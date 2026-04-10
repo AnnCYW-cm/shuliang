@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build
+.next/
+out/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Python
+*.egg-info/
+*.egg
+.eggs/
+
+# Logs
+*.log
+
+# Coverage
+.coverage
+htmlcov/
+.nyc_output/
+
+# Data files
+client/.data/

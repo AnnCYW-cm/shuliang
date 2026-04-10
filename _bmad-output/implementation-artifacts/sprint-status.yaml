@@ -1,0 +1,67 @@
+# Sprint Status — 薯量工坊 POC
+# Generated: 2026-02-15
+#
+# STATUS DEFINITIONS:
+#   backlog        - Not yet planned
+#   ready-for-dev  - Story created and ready for development
+#   in-progress    - Currently being implemented
+#   review         - Implementation complete, awaiting review
+#   done           - Reviewed and accepted
+
+sprint_name: "Sprint 1 - MVP Core"
+sprint_goal: "实现 AI 内容创作核心流程：认证 → 内容管理 → AI 生成 → 调研 → 日历 → 封面"
+
+development_status:
+  # Epic 1: 项目基础 & 认证系统
+  epic-1: "项目基础 & 认证系统"
+  1-1-project-init: review
+  1-2-supabase-auth: review
+  1-3-demo-mode: review
+  epic-1-retrospective: backlog
+
+  # Epic 2: 内容管理 CRUD
+  epic-2: "内容管理 CRUD"
+  2-1-content-model-api: review
+  2-2-content-list-page: review
+  2-3-content-edit-page: review
+  2-4-content-status: review
+  epic-2-retrospective: backlog
+
+  # Epic 3: AI 内容生成（核心）
+  epic-3: "AI 内容生成（核心）"
+  3-1-ai-backend-dashscope: review
+  3-2-ai-writer-ui: review
+  3-3-ai-result-save: review
+  epic-3-retrospective: backlog
+
+  # Epic 4: AI 增强 & 一键复制
+  epic-4: "AI 增强 & 一键复制"
+  4-1-regenerate-titles: review
+  4-2-regenerate-body-reference: review
+  4-3-copy-formatted-text: review
+  epic-4-retrospective: backlog
+
+  # Epic 5: 智能调研
+  epic-5: "智能调研"
+  5-1-research-backend: review
+  5-2-trending-page: review
+  5-3-viral-diagnosis: review
+  5-4-competitor-analysis: review
+  epic-5-retrospective: backlog
+
+  # Epic 6: 发布日历
+  epic-6: "发布日历"
+  6-1-calendar-api: review
+  6-2-calendar-view: review
+  epic-6-retrospective: backlog
+
+  # Epic 7: 封面编辑器
+  epic-7: "封面编辑器"
+  7-1-canvas-editor: review
+  7-2-cover-export-save: review
+  epic-7-retrospective: backlog
+
+  # Epic 8: AI 图文 Slides (P1)
+  epic-8: "AI 图文 Slides"
+  8-1-slides-preview: review
+  epic-8-retrospective: backlog
